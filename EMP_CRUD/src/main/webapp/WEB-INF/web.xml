@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://xmlns.jcp.org/xml/ns/javaee" xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee http://xmlns.jcp.org/xml/ns/javaee/web-app_4_0.xsd" id="WebApp_ID" version="4.0">
+  <display-name>EMP_CRUD</display-name>
+  <welcome-file-list>
+    <welcome-file>fetchAll</welcome-file>
+    
+  </welcome-file-list>
+  <servlet-mapping>
+  
+  <servlet-name>FA</servlet-name>
+  <url-pattern>/fetchAll</url-pattern>
+  </servlet-mapping>
+  
+  <servlet>
+  <servlet-name>FA</servlet-name>
+  <servlet-class>Emp.FetchAll</servlet-class>
+  </servlet>
+  
+  <servlet-mapping>
+  <servlet-name>UE</servlet-name>
+  <url-pattern>/UpdateEmp</url-pattern>
+  </servlet-mapping>
+  
+  <servlet>
+  <servlet-name>UE</servlet-name>
+  <servlet-class>Emp.UpdateEmp</servlet-class>
+  </servlet>
+  
+  
+  <servlet-mapping>
+  <servlet-name>EE</servlet-name>
+  <url-pattern>/EditEmp</url-pattern>
+  </servlet-mapping>
+  
+  <servlet>
+  <servlet-name>EE</servlet-name>
+  <servlet-class>com.Emp.EditEmp</servlet-class>
+  </servlet>
+  
+  
+  <servlet-mapping>
+  <servlet-name>DE</servlet-name>
+  <url-pattern>/DeleteEmp</url-pattern>
+  </servlet-mapping>
+  
+  <servlet>
+  <servlet-name>DE</servlet-name>
+  <servlet-class>Emp.DeleteEmp</servlet-class>
+  </servlet>
+</web-app>
